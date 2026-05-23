@@ -1,0 +1,54 @@
+import java.util.Scanner;
+
+public class DevelopmentGame {
+
+    public static void main(String[] args) {
+
+        Scanner input = new Scanner(System.in);
+        String ageInput;
+
+        while (true) {
+
+            System.out.print("Enter age (00 to quit): ");
+            ageInput = input.nextLine();
+
+            // Quit condition
+            if (ageInput.equals("00")) {
+                System.out.println("Game ended. Goodbye!");
+                break;
+            }
+
+            double age = Double.parseDouble(ageInput);
+
+            // Special rule
+            if (age == 18) {
+                System.out.println("You are a child. Enter another age.");
+                continue;
+            }
+
+            String stage = decide(age);
+            System.out.println("Stage of development: " + stage);
+        }
+
+        input.close();
+    }
+
+    public static String decide(double age) {
+
+        if (age >= 0 && age <= 2) {
+            return "Infant";
+        }
+        else if (age > 2 && age <= 12) {
+            return "Child";
+        }
+        else if (age > 12 && age < 18) {
+            return "Youth";
+        }
+        else if (age > 18) {
+            return "Adult";
+        }
+        else {
+            return "Invalid age";
+        }
+    }
+}

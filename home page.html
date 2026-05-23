@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#5a2b8f">
+
+  <title>Matric APS Calculator • 2026 Applications</title>
+
+  <style>
+    :root {
+      --primary: #5a2b8f;
+      --primary-dark: #4a2375;
+      --accent: #c12b6a;
+      --bg: #f9f9ff;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --success: #10b981;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Navigation */
+    nav {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .nav-logo {
+      font-weight: 800;
+      font-size: 1.45rem;
+      color: var(--primary);
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-weight: 600;
+      font-size: 15.5px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f2937;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      color: white;
+      text-align: center;
+      padding: 100px 20px 100px;
+      position: relative;
+      overflow: hidden;
+      margin-top: 0;
+    }
+
+    header.hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(circle at 30% 70%, rgba(255,255,255,0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 8vw, 56px);
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+
+    .hero p.lead {
+      font-size: clamp(18px, 4vw, 24px);
+      max-width: 720px;
+      margin: 0 auto 32px;
+      opacity: 0.95;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: white;
+      color: var(--primary);
+      font-size: 19px;
+      font-weight: 700;
+      padding: 16px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      transition: all 0.25s ease;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: -80px auto 60px;
+      padding: 0 20px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin: 60px 0;
+    }
+
+    .feature-card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 32px 24px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .feature-icon {
+      font-size: 42px;
+      margin-bottom: 16px;
+      color: var(--primary);
+    }
+
+    .feature-card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .section {
+      margin: 80px 0;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      color: var(--primary);
+    }
+
+    .section p {
+      max-width: 680px;
+      margin: 0 auto 32px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header.hero { padding: 80px 16px 90px; }
+      .cta-button { font-size: 17px; padding: 14px 32px; }
+      .nav-links { gap: 20px; font-size: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <div class="nav-logo">SA Uni Guide</div>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#" class="active">APS Calculator</a>
+        <a href="#">Deadlines</a>
+        <a href="#">Bursaries</a>
+      </div>
+    </div>
+  </nav>
+
+<header class="hero">
+  <h1>Matric APS Calculator</h1>
+  <p class="lead">See instantly if your matric results qualify you for university, college, or diploma courses </p>
+  <a href="aps score calculate.html" class="cta-button">Calculate My APS Now →</a>
+</header>
+
+<div class="container">
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <h3>Accurate APS Score</h3>
+      <p>Uses the official South African points system (best 6 subjects, Life Orientation excluded)</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🎯</div>
+      <h3>Course Eligibility Check</h3>
+      <p>Quick guide to popular degrees & diplomas (Nursing, Engineering, Teaching, Commerce & more)</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📱</div>
+      <h3>Mobile First</h3>
+      <p>Works perfectly on your phone — no zooming issues, clean number pad on iPhone</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>How It Works</h2>
+    <p>1. Enter your matric marks (0–100) for your subjects<br>2. The tool automatically picks your best 6 subjects and converts them to APS points<br>3. See your total APS score + advice on what courses you likely qualify for</p>
+  </div>
+
+  <div class="section">
+    <h2>Who Is This For?</h2>
+    <p>Matriculants applying for 2026 intake<br>Anyone rewriting/upgrading matric subjects<br>Parents & guardians helping with applications<br>Counsellors & teachers guiding learners</p>
+  </div>
+
+  <div class="section">
+    <h2>Important Notes</h2>
+    <p class="muted">This is a free helper tool — not an official university or DBE calculator.<br>Always double-check your final APS with your official results slip and the university/CAO requirements.<br>Requirements can change slightly each year.</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Matric APS Calculator • Made for South African matriculants •
+</footer>
+
+</body>
+</html>

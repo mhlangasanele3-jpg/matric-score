@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bursaries & Scholarships for 2026/2027</title>
+  <style>
+    :root {
+      --primary: #4b2b8d;
+      --accent: #c12b6a;
+    }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: #f8f9fc;
+      color: #1f2937;
+    }
+    header {
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      color: white;
+      text-align: center;
+      padding: 60px 20px 40px;
+    }
+    header h1 { margin: 0; font-size: 2.4rem; }
+    
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .bursary-name {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .provider {
+      color: #64748b;
+      font-weight: 600;
+    }
+    .details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .detail-item {
+      background: #f8fafc;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bursaries & Scholarships 2026/2027</h1>
+    <p>Financial Aid Opportunities for Matriculants</p>
+  </header>
+
+  <div class="container">
+    <a href="aps score calculate.html" class="back-btn">← Back to APS Calculator</a>
+
+    <div class="card">
+      <div class="bursary-name">NSFAS Funding</div>
+      <div class="provider">National Student Financial Aid Scheme</div>
+      <div class="details">
+        <div class="detail-item"><strong>Amount:</strong> Full tuition + allowance</div>
+        <div class="detail-item"><strong>Eligibility:</strong> Household income < R600,000</div>
+        <div class="detail-item"><strong>Closing Date:</strong> 31 March 2026</div>
+        <div class="detail-item"><strong>APS:</strong> No minimum (but must be accepted)</div>
+      </div>
+      <a href="https://www.nsfas.org.za/" target="_blank" class="btn">Apply for NSFAS →</a>
+    </div>
+
+    <div class="card">
+      <div class="bursary-name">Funza Lushaka Bursary</div>
+      <div class="provider">Department of Basic Education</div>
+      <div class="details">
+        <div class="detail-item"><strong>Field:</strong> Teaching (Education)</div>
+        <div class="detail-item"><strong>Amount:</strong> Full coverage</div>
+        <div class="detail-item"><strong>Closing Date:</strong> 31 January 2026</div>
+        <div class="detail-item"><strong>APS:</strong> Minimum 25+</div>
+      </div>
+      <a href="https://www.funzalushaka.doe.gov.za/" target="_blank" class="btn">Apply Now →</a>
+    </div>
+
+    <div class="card">
+      <div class="bursary-name">SASOL Bursary</div>
+      <div class="provider">SASOL</div>
+      <div class="details">
+        <div class="detail-item"><strong>Field:</strong> Engineering, Chemistry, Geology</div>
+        <div class="detail-item"><strong>Amount:</strong> Full bursary</div>
+        <div class="detail-item"><strong>Closing Date:</strong> August 2026</div>
+        <div class="detail-item"><strong>APS:</strong> Minimum 30+</div>
+      </div>
+      <a href="https://www.sasol.com/" target="_blank" class="btn">Apply →</a>
+    </div>
+
+    <div class="card">
+      <div class="bursary-name">Nedbank Bursary Programme</div>
+      <div class="provider">Nedbank</div>
+      <div class="details">
+        <div class="detail-item"><strong>Field:</strong> Commerce, IT, Engineering</div>
+        <div class="detail-item"><strong>Amount:</strong> Tuition + living expenses</div>
+        <div class="detail-item"><strong>Closing Date:</strong> 31 July 2026</div>
+        <div class="detail-item"><strong>APS:</strong> Minimum 28+</div>
+      </div>
+      <a href="https://www.nedbank.co.za/" target="_blank" class="btn">Apply →</a>
+    </div>
+
+    <div class="card">
+      <div class="bursary-name">Ikusasa Student Financial Aid Programme (ISFAP)</div>
+      <div class="provider">ISFAP</div>
+      <div class="details">
+        <div class="detail-item"><strong>Eligibility:</strong> Students from low-income households</div>
+        <div class="detail-item"><strong>Closing Date:</strong> Varies by university</div>
+        <div class="detail-item"><strong>APS:</strong> Varies</div>
+      </div>
+      <a href="https://www.isfap.co.za/" target="_blank" class="btn">Learn More →</a>
+    </div>
+
+    <p style="text-align:center; margin-top:40px; color:#666; font-size:14px;">
+      <strong>Tip:</strong> Apply early! Many bursaries close between January and September.<br>
+      Always check the official website for the latest information and requirements.
+    </p>
+  </div>
+
+</body>
+</html>
